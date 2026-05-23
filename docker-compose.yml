@@ -1,0 +1,32 @@
+version: "3.8"
+
+services:
+
+  postgres:
+    image: postgres:15
+    environment:
+      POSTGRES_DB: swiftpay
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: 0000
+    ports:
+      - "5432:5432"
+
+  redis:
+    image: redis:7
+    ports:
+      - "6379:6379"
+
+  kafka:
+    image: bitnami/kafka:latest
+    ports:
+      - "9092:9092"
+
+  transaction-gateway:
+    build: ./transaction-gateway
+    ports:
+      - "8080:8080"
+
+  ledger-service:
+    build: ./ledger-service
+    ports:
+      - "8081:8081"
