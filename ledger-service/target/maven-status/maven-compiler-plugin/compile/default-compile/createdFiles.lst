@@ -1,8 +1,0 @@
-com\swiftpay\ledger\repository\PaymentRepository.class
-com\swiftpay\ledger\repository\AccountRepository.class
-com\swiftpay\ledger\entity\Account.class
-com\swiftpay\ledger\LedgerServiceApplication.class
-com\swiftpay\ledger\entity\Payment.class
-com\swiftpay\ledger\service\LedgerService.class
-com\swiftpay\ledger\config\KafkaConfig.class
-com\swiftpay\ledger\consumer\PaymentConsumer.class
